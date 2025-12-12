@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium art gallery showcasing extraordinary works from talented artists worldwide. Discover paintings, sculptures, photography, and digital art.">
+    <meta property="og:title" content="Visual Arts Gallery - Finding Warmth">
+    <meta property="og:description" content="A visual journey through moments of comfort, connection, and light.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=1200&h=630&fit=crop&q=85">
+    <meta property="og:type" content="website">
+    <title>Visual Arts Gallery - Finding Warmth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h1>VISUAL ARTS</h1>
+                <span class="logo-subtitle">Gallery</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#featured" class="nav-link">Gallery</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">🌙</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="animated-dots"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Finding Warmth</h1>
+            <p class="hero-subtitle animate-fade-in-delay">A visual journey through moments of comfort, connection, and light</p>
+            <div class="hero-buttons animate-fade-in-delay-2">
+                <a href="presentation.html" class="btn btn-primary">Explore the Journey</a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="10">0</h3>
+                    <p>Photographs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="filter-section" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Journey</h2>
+                <p class="section-subtitle">Moments of warmth captured through the lens</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be dynamically generated -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">The Art of Finding Warmth</h2>
+                    <p class="about-text">
+                        My photo essay is called "Finding Warmth." It shows how we experience warmth in everyday life. This project fulfills the prompt, "The Art Around Us."
+                    </p>
+                    <p class="about-text">
+                        My idea of art has changed a lot during this assignment. I used to think art had to be a painting or a sculpture in a museum. It meant a focus on looks or great skill. Now I have a different idea. Art is anything that carries deep meaning. It creates a strong feeling. It helps people and communities survive. This change lets me see art in functional things, nature, and spiritual life.
+                    </p>
+                    <p class="about-text">
+                        My subject is warmth. I mean the physical feeling and the emotional comfort that keeps us going. This topic is not what people usually think of as art. It focuses on feelings and useful objects instead of just beauty.
+                    </p>
+                    <p class="about-text">
+                        I photographed many things that bring warmth. This included a statue in the snow lit by yellow lights. It also included a fire in a student center. I showed natural things like the Tree of Wisdom channeling the sun's warmth. I also included the guidance of a Mentor, which is the art of finding warmth. The Sunset is the main source of warmth and life.
+                    </p>
+                    <p class="about-text">
+                        My theme, "Finding Warmth," fits my new definition of art perfectly. If art gives meaning and helps life, then the search for warmth is a core kind of art.
+                    </p>
+                    <p class="about-text">
+                        Fire gives us real warmth. It keeps us alive. Water needs warmth to flow, shown by The Fountain. The internal body temperature of Ducks is warm, which moves their blood. These things are art because they are needed for existence.
+                    </p>
+                    <p class="about-text">
+                        The window in Main Hall stands for religion. People get warmth from religion. The Tree means the Christmas season. This is a time of giving. We get warmth in our hearts when we give. Help from a mentor gives emotional warmth and direction.
+                    </p>
+                    <p class="about-text">
+                        The simple things that give us comfort, sustain our bodies, and feed our souls are the most important art all around us. They help us find warmth.
+                    </p>
+                </div>
+                <div class="about-images">
+                    <div class="artist-photo-container">
+                        <img src="assets/Nate.jpg" alt="Artist Portrait" class="artist-photo">
+                        <div class="photo-frame-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Inspired</h2>
+                <p>Subscribe to our newsletter for exclusive previews, artist interviews, and exhibition updates</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required class="newsletter-input">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h3>VISUAL ARTS</h3>
+                        <span>Gallery</span>
+                    </div>
+                    <p>A visual journey through moments of warmth, comfort, and connection.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#featured">Gallery</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Experience</h4>
+                    <ul class="footer-links">
+                        <li><a href="#featured">Gallery</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Visual Arts Gallery. All photographs taken in 2025.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">‹</button>
+        <button class="lightbox-next" id="lightboxNext">›</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxArtist"></p>
+                <p id="lightboxDetails"></p>
+                <div class="lightbox-actions">
+                    <button class="btn btn-secondary lightbox-share">Share</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

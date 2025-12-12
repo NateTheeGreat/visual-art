@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finding Warmth - An Immersive Journey">
+    <title>Finding Warmth - Presentation Mode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="presentation.css">
+</head>
+<body>
+    <!-- Exit Button -->
+    <a href="index.html" class="exit-btn" title="Exit Presentation">
+        <span>✕</span>
+    </a>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter">
+        <span id="currentSlide">1</span>
+        <span class="separator">/</span>
+        <span id="totalSlides">13</span>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="nav-arrow nav-prev" id="prevBtn" title="Previous (←)">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <path d="M25 30L15 20L25 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+    
+    <button class="nav-arrow nav-next" id="nextBtn" title="Next (→)">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <path d="M15 30L25 20L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Slides Container -->
+    <div class="slides-container" id="slidesContainer">
+        <!-- Slides will be dynamically generated -->
+    </div>
+
+    <!-- Slide Indicators -->
+    <div class="slide-indicators" id="slideIndicators">
+        <!-- Indicators will be dynamically generated -->
+    </div>
+
+    <script src="presentation.js"></script>
+</body>
+</html>
